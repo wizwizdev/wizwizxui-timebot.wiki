@@ -350,7 +350,7 @@ chatID=-1001770677474
 <div dir="ltr">
 
 ```
-if($spamInfo['count'] >= 20){
+if($spamInfo['count'] >= 50){
 ```
 
 </div>
