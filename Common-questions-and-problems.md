@@ -357,4 +357,18 @@ if($spamInfo['count'] >= 20){
 
 رو پیدا کنید به ۱۰۰ تغییرش بدید
 
+
+<br>
+
+### 22 - نحوه دسترسی به پنل مشخصات حجم کانفیگ به صورت وب
+
+<div dir="ltr">
+
+```
+https://domain.com/wizwizxui-timebot/search.php
+```
+
+</div>
+
+
 </div>
