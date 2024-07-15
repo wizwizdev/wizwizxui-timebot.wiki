@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 ## مشکل 1:
 ![image](https://github.com/user-attachments/assets/838b131f-d637-4536-a57e-69a7393d330a)
 
@@ -21,4 +23,4 @@
 
 
 
-## مشکل 3:
+</div>
